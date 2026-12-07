@@ -17,10 +17,10 @@ class DatabaseSeeder extends Seeder
         // User::factory(10)->create();
 
         User::factory()->create([
-            'name' => 'Adiyoga',
-            'username' => 'adiyoga27',
-            'email' => 'adiyoga27@gmail.com',
-            'password' => Hash::make('bogis1996'),
+            'name' => 'JapaMart',
+            'username' => 'japamart',
+            'email' => 'japamart@gmail.com',
+            'password' => Hash::make('japamart'),
             'role' => 'admin',
         ]);
     }
